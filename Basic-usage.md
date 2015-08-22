@@ -1,7 +1,7 @@
 ## MagicZoom.js Wiki
 ### A jQuery image-zoom plugin that works with mouse and touch events and is compatible with bootstrap 3.3.5
 ***
-### Basic implementation
+### Basic usage
 The plugin must be attached to a < img > element to work.
 ```javascript
 $(document).ready(function(){
